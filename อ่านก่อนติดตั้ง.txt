@@ -1,9 +1,10 @@
-﻿LumiDash · คู่มือสั้นสำหรับผู้เล่น · Player guide · 玩家簡易說明
+﻿LumiDash · คู่มือสั้นสำหรับผู้เล่น · Player guide · 玩家簡易說明 · Panduan pemain
 ====================================================================
 
   ภาษาไทย ..... อยู่ด้านล่างนี้
   English ..... further down: "LumiDash · Player guide"
-  繁體中文 ..... 在最後：「LumiDash · 玩家簡易說明」
+  繁體中文 ..... 在後面：「LumiDash · 玩家簡易說明」
+  Bahasa Indonesia ..... paling akhir: "LumiDash · Panduan pemain"
 
 
 LumiDash เป็นโปรแกรมแฟนเมดสำหรับเล่น Lumivara Online หลายบัญชี ไม่เป็นทางการ ไม่เกี่ยวข้องกับผู้พัฒนาเกม
@@ -42,7 +43,7 @@ LumiDash เป็นโปรแกรมแฟนเมดสำหรับ�
       4) เบราว์เซอร์ถามว่าจะเปิด LumiDash ไหม ให้กดเปิด แล้วหน้าต่างเกมจะเข้าเกมเอง
     ทำทีละบัญชี
   • login แล้ว LumiDash จำไว้ให้ ครั้งต่อไปกด "เปิด" ก็เข้าเกมได้เลย
-  • เปลี่ยนภาษา (ไทย / English / 繁體中文): ปุ่ม "ตั้งค่า" มุมขวาบนของ Dashboard › ช่องแรก "ภาษา · Language · 語言"
+  • เปลี่ยนภาษา (ไทย / English / 繁體中文 / Bahasa Indonesia): ปุ่ม "ตั้งค่า" มุมขวาบนของ Dashboard › ช่องแรก "ภาษา · Language · 語言 · Bahasa"
   • LumiDash ตัวนี้เปิดเกมผ่านลิงก์ชวนเพื่อนของคนที่ส่งโปรแกรมให้ (เหมือนกดลิงก์ "ชวนเพื่อน" ของเกม)
     ถ้าเป็นไอดีใหม่ (เริ่มเล่นไม่เกิน 7 วัน) แล้วเติมเงินในเกมรวมครบ 600 บาท เกมให้ EXP Scroll x2 + Drop Scroll x2 กับคุณ
     และให้รางวัลกับคนที่ชวน · ไอดีที่เล่นมาเกิน 7 วัน หรือผูกโค้ดคนอื่นไว้แล้ว ไม่มีผลอะไร
@@ -174,7 +175,7 @@ Questions or problems: ask the person who gave you this program, not the game's 
       4) The browser asks whether to open LumiDash: press Open, and the game window goes into the game by itself
     One account at a time
   • LumiDash remembers the login: next time, "Open" goes straight into the game
-  • Language (ไทย / English / 繁體中文): "Settings", top right of the Dashboard › first row "ภาษา · Language · 語言"
+  • Language (ไทย / English / 繁體中文 / Bahasa Indonesia): "Settings", top right of the Dashboard › first row "ภาษา · Language · 語言 · Bahasa"
   • This LumiDash opens the game through the invite link of the person who gave it to you (as the game's own "Invite" link does)
     A new account (playing for 7 days or less) that tops up 600 baht (THB) in total in the game gets EXP Scroll x2 + Drop Scroll x2 from the game,
     and the one who invited gets a reward · accounts older than 7 days, or already tied to someone else's code, aren't affected
@@ -307,7 +308,7 @@ LumiDash 是粉絲自製的程式，用來同時玩多個 Lumivara Online 帳號
       4) 瀏覽器詢問是否開啟 LumiDash 時，按「開啟」，遊戲視窗就會自動進入遊戲
     一次一個帳號
   • 登入後 LumiDash 會記住，下次按「開啟」就能直接進入遊戲
-  • 語言（ไทย / English / 繁體中文）：Dashboard 右上角的「設定」› 第一列「ภาษา · Language · 語言」
+  • 語言（ไทย / English / 繁體中文 / Bahasa Indonesia）：Dashboard 右上角的「設定」› 第一列「ภาษา · Language · 語言 · Bahasa」
     Windows 是中文的電腦，第一次開啟就是中文
   • 這個 LumiDash 會用把程式傳給你的人的邀請連結開啟遊戲（就跟遊戲裡的「邀請好友」連結一樣）
     依遊戲的規定，新帳號（開始玩 7 天內）在遊戲中累計儲值滿 600 泰銖（THB），遊戲會送你 EXP Scroll x2 + Drop Scroll x2，
@@ -397,3 +398,137 @@ LumiDash 是粉絲自製的程式，用來同時玩多個 Lumivara Online 帳號
   Ctrl+Shift+D   開啟／關閉 Dashboard
   F11            全螢幕
   Ctrl+R         重新載入遊戲頁面（遊戲卡住時）
+
+
+
+====================================================================
+
+LumiDash · Panduan pemain
+=========================
+
+LumiDash adalah program buatan penggemar untuk main Lumivara Online dengan beberapa akun. Tidak resmi, dan tidak terkait dengan pengembang game.
+
+  • Beberapa akun sekaligus, masing-masing dengan jendela dan login sendiri (hingga 10 akun · lewat 3, yang tanpa Premium tidak dapat EXP atau drop, sesuai aturan game: lihat 3)
+  • Satu Dashboard untuk semua akun: HP/SP/EXP, EXP per jam, waktu ke level berikutnya, peta, monster di sekitar, party, chat, tas
+  • Notifikasi saat akun butuh kamu, misalnya terputus, mati, atau Auto Play berhenti
+  • Hanya membaca: tidak pernah mengklik atau bermain untukmu (Auto Play adalah fitur game sendiri)
+
+Ada masalah atau pertanyaan: tanya orang yang memberimu program ini, bukan staf game, karena program ini bukan milik mereka.
+
+
+1. Instalasi
+------------
+  • Versi terbaru ada di https://github.com/popodai/lumidash/releases/latest
+    Ambil satu file "LumiDash-Setup-<versi>.exe" ("latest.yml" untuk update LumiDash sendiri: tidak perlu diunduh)
+    GitHub tidak bisa dibuka? File yang sama ada di https://lumidash.pages.dev (yang asli hanya ada di dua tempat ini)
+  • Tidak ada lagi yang perlu diinstal. Berjalan di Windows 10 atau Windows 11 64-bit, tanpa hak administrator
+    Game berjalan di Microsoft Edge WebView2 milik Windows, yang sudah ada di Windows 11 dan di hampir semua PC Windows 10
+    Kalau PC belum punya, LumiDash bertanya saat pertama dibuka, lalu mengunduhnya dari Microsoft dan memasangnya (perlu internet, beberapa menit)
+  • Klik dua kali "LumiDash-Setup-….exe"
+  • Kalau browser memperingatkan file ini jarang diunduh, pilih untuk menyimpannya (Simpan / Tetap simpan)
+  • Windows mungkin menampilkan kotak biru "Windows melindungi PC Anda", karena program belum ditandatangani:
+    tekan "Info selengkapnya", lalu tombol "Tetap jalankan" yang muncul
+  • Tekan Next sampai selesai (pengaturan bawaan sudah pas, tanpa hak administrator): ikon LumiDash muncul di Desktop dan di menu Start
+
+
+2. Pertama dibuka dan login
+---------------------------
+  • LumiDash membuka Dashboard dengan "Akun 1": tekan "Buka" di situ dan jendela game muncul
+  • Login di jendela game itu, seperti di web
+  • Login dengan Google dilakukan di browser-mu, karena Google tidak mengizinkannya di dalam program seperti ini
+      1) Tekan login Google (Sign in with Google) di jendela game: browser-mu membuka halaman LumiDash "Login ke Lumivara Online dengan Google"
+      2) Kalau jendela Google tidak muncul, tekan "Login dengan Google" di halaman itu
+      3) Pilih akun Google milik akun game itu
+      4) Browser bertanya apakah mau membuka LumiDash: tekan Buka, dan jendela game masuk ke game sendiri
+    Satu akun setiap kali
+  • LumiDash mengingat login: lain kali, "Buka" langsung masuk ke game
+  • Bahasa (ไทย / English / 繁體中文 / Bahasa Indonesia): "Pengaturan" di kanan atas Dashboard › baris pertama "ภาษา · Language · 語言 · Bahasa"
+    Di PC dengan Windows berbahasa Indonesia, LumiDash langsung berbahasa Indonesia saat pertama dibuka
+  • LumiDash ini membuka game lewat link undangan orang yang memberikannya kepadamu (seperti link "Undang teman" di game)
+    Akun baru (main 7 hari atau kurang) yang top up total 600 baht (THB) di game mendapat EXP Scroll x2 + Drop Scroll x2 dari game,
+    dan yang mengundang mendapat hadiah · akun yang lebih dari 7 hari, atau sudah terikat kode orang lain, tidak terpengaruh
+
+
+3. Beberapa akun
+----------------
+  • Tekan "Tambah" di Dashboard untuk menambah akun (hingga 10), lalu login ke akun game itu di jendela barunya
+  • Jangan login ke akun game yang sama di dua jendela
+  • Aturan game: satu IP bisa main 3 karakter sekaligus secara gratis. Lewat 3, semuanya butuh Premium,
+    atau yang tanpa Premium tidak dapat EXP atau drop dan tidak bisa trade, memakai Pasar, atau menjual ke NPC (atau tidak bisa masuk game sama sekali)
+    Ponsel, PC lain, atau game yang terbuka di browser di internet yang sama ikut dihitung
+  • LumiDash tidak melarangmu membuka lebih dari 3 (misalnya karakter yang hanya memberi buff): saat akun ke-4 terbuka, sebuah kotak memberi tahu sekali
+    akun mana yang tanpa Premium, dan akun tetap dibuka · akun di game tanpa Premium saat lebih dari 3 terbuka mendapat notifikasi dan tanda di kartunya,
+    dan kamu diberi tahu 30 menit sebelum Premium akun mana pun habis (sekali per akun; nonaktifkan di Pengaturan › Notifikasi › "Lebih dari 3 akun": kartu tetap menampilkannya)
+    (LumiDash hanya melihat akunnya sendiri: hitung sendiri ponsel dan PC lain)
+  • Judul jendela game menyebut akunnya, misalnya "Akun 2 · nama karakter"
+
+
+4. Sembunyikan game dan Tutup game (tidak sama)
+-----------------------------------------------
+  • Sembunyikan game = game tetap jalan dan Auto Play terus berjalan; hanya jendelanya yang hilang
+      - Selama game terbuka, PC tidak tidur karena didiamkan (layar tetap mati sesuai pengaturan), jadi game bisa main semalaman
+        Agar PC bisa tidur: keluar dari LumiDash, atau tidurkan PC sendiri
+      - Tekan "Sembunyikan game" di sebelah nama karakter di Dashboard (satu akun setiap kali), dan "Ke game" untuk memunculkannya lagi
+      - Atau klik ikon LumiDash di pojok kanan bawah layar untuk menyembunyikan/menampilkan semua akun sekaligus
+        (tidak ada ikon di sana? tekan panah ^ di sebelah jam)
+  • Tutup game = karakter keluar dari game dan Auto Play berhenti
+      - Tombol "Tutup game" di Dashboard (bertanya dulu), atau X di jendela game
+      - Akun tetap di daftar: tekan "Buka" untuk main lagi
+  • Keluar dari program: klik kanan ikon LumiDash di pojok kanan bawah lalu pilih "Keluar"
+
+
+5. Notifikasi
+-------------
+  • LumiDash memberi tahu saat: akun terputus dan tidak kembali dalam semenit, karakter mati,
+    Auto Play sepertinya berhenti (tidak memukul selama 5 menit; untuk karakter yang Auto Play-nya diatur hanya buff, tidak pakai skill), ada yang berbisik, ada yang mengundangmu ke party atau minta gabung party-mu, item hampir habis
+  • Selama masih ada masalah, ikon di pojok kanan bawah diberi titik merah. Klik notifikasi untuk ke jendela game akun itu
+  • Mengawasi potion atau item: Dashboard › tab "Tas" › tekan item › centang "Ingatkan di bawah" lalu isi jumlahnya
+  • Potion terpakai: tab "Tas" menunjukkan berapa botol tiap potion terpakai per jam, berapa yang diambil, dan kapan habis; muncul setelah 5 menit main
+  • Notifikasi juga ke Telegram, kalau mau (opsional: notifikasi Windows tetap seperti biasa)
+      1) Di Telegram, chat dengan @BotFather, ketik /newbot dan beri nama bot-mu: kamu dapat KEY
+      2) Pengaturan › tab "Telegram" › tempel KEY lalu tekan "Hubungkan"
+      3) Tekan "Buka chat dengan bot", lalu START di Telegram (atau kirim apa saja): LumiDash tersambung sendiri, dan bot menyapa
+    Sejak itu, yang aktif muncul di Windows dan di Telegram · hanya mengirim saat ada notifikasi, jadi tidak memperlambat game
+    Notifikasi (nama karakter, bisikan) lewat server Telegram · jangan beri tahu siapa pun KEY-mu · tekan "Putuskan" saat berhenti memakainya
+    Kalau Pengaturan menulis "Akun Telegram penerima notifikasi memblokir bot ini" (misalnya bot dihentikan atau diblokir saat menghapus chat):
+      tekan "Buka chat dengan bot", lalu Restart atau Unblock di Telegram: LumiDash tahu dan lanjut, tanpa KEY baru
+  • Tiap jenis aktif atau nonaktif, menitnya, dan tombol "Tes notifikasi" ada di tab "Notifikasi" Pengaturan ("Pengaturan", kanan atas Dashboard)
+    Kalau tesnya tidak muncul, pastikan "Jangan ganggu" di Windows nonaktif
+
+
+6. PC panas atau lambat
+-----------------------
+  • Game yang disembunyikan tetap menggambar seperti di layar: 3 akun terbuka sama seperti 3 game di layar
+    Setiap akun main dengan kecepatan penuh, tersembunyi, diperkecil atau tertutup: LumiDash tidak memperlambat satu pun
+  • Yang paling membantu: di game, buka pengaturannya, dan di "Layar penghemat baterai" pilih "Setelah 1 menit tanpa ketukan", untuk tiap akun
+    Setelah semenit tanpa menyentuh game, game berhenti menggambar, sementara Auto Play tetap jalan dan Dashboard tetap melihat semuanya ("Geser untuk kembali ke game" untuk kembali)
+    Selama itu halaman game memakai sekitar seperempat CPU-nya, dan LumiDash menurunkan memori halaman itu sendiri
+  • Di game, atur "Batas FPS" ke 30 dan "Kualitas gambar" ke rendah, untuk tiap akun
+  • Dashboard tidak perlu tetap terbuka: saat ditutup, game tetap jalan dan notifikasi tetap berfungsi
+    Untuk membukanya lagi: klik kanan ikon LumiDash di pojok kanan bawah › Dashboard (atau Ctrl+Shift+D di jendela game)
+  • Laptop dengan kartu grafis terpisah, kalau game lambat: Pengaturan Windows › Sistem › Layar › Grafis
+    › tambahkan msedgewebview2.exe (di C:\Program Files (x86)\Microsoft\EdgeWebView\Application\<nomor versi>) lalu pilih Performa tinggi
+    Lebih mulus, tapi lebih panas dan lebih boros baterai
+
+
+7. Update dan uninstal
+----------------------
+  • LumiDash meng-update dirinya sendiri: mengecek saat dibuka dan tiap 15 menit. Saat ada versi baru, sebuah jendela memberi tahu yang baru
+    (tidak merebut keyboard dari game: tombolnya di taskbar berkedip)
+      - Tekan "Update": LumiDash mengunduhnya, menutup, memasang, lalu terbuka lagi sendiri (sekitar satu menit), dengan akun yang terbuka dibuka lagi
+        Karakter keluar dari game sebentar. Kalau sedang di tengah sesuatu, tekan "Nanti"
+      - Setelah "Nanti", update menunggu di tombol emas "Update <versi>" di kanan atas Dashboard: tekan saat siap
+      - Untuk mengecek sendiri: klik kanan ikon LumiDash di pojok kanan bawah › "Cek update", atau di Pengaturan
+  • Dapat installer baru sendiri (atau dari https://github.com/popodai/lumidash/releases/latest atau https://lumidash.pages.dev)? Pasang di atas yang lama:
+    login dan pengaturan tetap (kalau LumiDash terbuka, installer bertanya dan menutupnya)
+  • Dari versi lama (0.4.x): login setiap akun, pengaturan game, dan KEY Telegram ikut terbawa, tanpa perlu diatur lagi;
+    sisa versi lama dihapus, membebaskan ratusan MB
+    LumiDash mengecek tanda tangan setiap update sebelum memasangnya: kalau tidak cocok, tidak dipasang
+  • Uninstal: Pengaturan Windows › Aplikasi, cari LumiDash lalu tekan Uninstal
+    Login dan pengaturan tetap di %APPDATA%\LumiDash: hapus juga folder itu untuk menghapus semuanya
+
+
+Pintasan (di jendela LumiDash)
+  Ctrl+Shift+D   Dashboard buka/tutup
+  F11            layar penuh
+  Ctrl+R         muat ulang halaman game (saat game macet)
