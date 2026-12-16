@@ -79,17 +79,22 @@ LumiDash เป็นโปรแกรมแฟนเมดสำหรับ�
 
 5. แจ้งเตือน
 ------------
-  • LumiDash เด้งแจ้งเตือนเมื่อ: หลุดแล้วไม่ต่อกลับเองใน 1 นาที, ตัวละครตาย,
-    Auto Play น่าจะหยุด (ไม่ได้ตีอะไรเลย 5 นาที · ตัวที่ตั้ง Auto Play เป็น "บัฟอย่างเดียว ไม่โจมตี" นับจากการใช้สกิล), มีคนกระซิบ, มีคนชวนหรือขอเข้าปาร์ตี้, ไอเทมใกล้หมด
+  • กด Silver รอบนี้เพื่อเริ่มรอบฟาร์มใหม่ หรือกดเวลาเล่นเพื่อเริ่มเฉพาะบัญชีที่เลือก ดูสรุปก่อนหน้าได้หนึ่งรอบจนปิดบัญชีหรือเปลี่ยนตัวละคร
+  • กดรูปตาที่ Dashboard เพื่อดูเรื่องที่ต้องจัดการ ประวัติ และสถานะเครื่อง เลือกเฝ้าฟาร์มแยกแต่ละบัญชีได้
+  • เปิด LumiDash ทิ้งไว้ แล้วเลือก “ปลุกถ้าไม่เกิดเอง” หรือ “ปลุกทุกครั้งที่ตาย” แอปจะหยุดปลุกเองเมื่อตัวละครกลับไปฟาร์ม
+  • กด “พักปลุก 1 นาที” เพื่อให้ปลุกซ้ำ หรือกดค้าง 3 วินาทีเพื่อหยุดปลุกครั้งนี้
+  • “ปิดเสียงชั่วคราว” ปิดทั้งเสียงเตือนและเสียงปลุกทุกบัญชีบนเครื่องนี้ ข้อความยังส่งตามเดิม
+  • “พักแจ้งเตือน” ยังแจ้งเรื่องด่วนและปลุกตามที่ตั้งไว้ ถ้าอยากให้ปลุกในช่วงเงียบทุกวันด้วย ให้เปิด “ปลุกด้วยในช่วงเงียบ”
+  • ตั้งค่า › แจ้งเตือน เลือกวิธีแจ้งแต่ละเรื่อง เช่น หลุดนาน 3 นาที ตาย ไม่ได้ฟาร์ม หรือไอเทมใกล้หมด เปิดช่องทางเพื่อเลือกเครื่องนี้ Telegram หรือ Discord
   • ระหว่างที่ยังมีเรื่อง ไอคอนมุมขวาล่างจะมีจุดแดง คลิกแจ้งเตือนเพื่อไปที่หน้าต่างเกมของบัญชีนั้น
   • เฝ้ายาหรือไอเทม: Dashboard › แท็บ "กระเป๋า" › กดที่ไอเทม › ติ๊ก "เตือนเมื่อน้อยกว่า" แล้วใส่จำนวน
   • ยาที่ใช้ไป: แท็บ "กระเป๋า" บอกว่ายาแต่ละชนิดใช้กี่ขวดต่อชั่วโมง เก็บได้เท่าไร และจะหมดในอีกนานแค่ไหน เริ่มแสดงเมื่อเล่นครบ 5 นาที
   • แจ้งเตือนเข้า Telegram ด้วยก็ได้ (ไม่ใส่ก็ไม่เป็นไร เตือนที่ Windows เหมือนเดิม)
       1) ใน Telegram คุยกับ @BotFather พิมพ์ /newbot ตั้งชื่อบอท จะได้ KEY
-      2) หน้าตั้งค่า › แท็บ "Telegram" › วาง KEY แล้วกด "เชื่อมต่อ"
+      2) ตั้งค่า › แจ้งเตือน › ช่องทาง › Telegram วาง KEY แล้วกด "เชื่อมต่อ"
       3) กดปุ่ม "เปิดแชทกับบอท" แล้วกด START ใน Telegram (หรือส่งข้อความอะไรก็ได้) โปรแกรมจะเชื่อมต่อให้เอง และบอทจะส่งข้อความทักมา
-    จากนั้นเรื่องที่เปิดไว้จะเด้งทั้ง Windows และ Telegram · ส่งเฉพาะตอนมีแจ้งเตือน จึงไม่ทำให้เกมช้า
-    ข้อความแจ้งเตือน (ชื่อตัวละคร ข้อความกระซิบ) จะผ่านเซิร์ฟเวอร์ของ Telegram · อย่าบอก KEY กับใคร · ไม่ใช้แล้วกด "เลิกเชื่อมต่อ"
+    เลือกได้ว่าให้ส่งเรื่องใดไปยังแชต โดยปกติจะซ่อนเนื้อหากระซิบและคำเชิญ
+    ข้อความแจ้งเตือน (ชื่อตัวละคร และข้อความส่วนตัวหากเปิดให้ส่ง) จะผ่านเซิร์ฟเวอร์ของ Telegram · อย่าบอก KEY กับใคร · ไม่ใช้แล้วกด "เลิกเชื่อมต่อ"
     ถ้าหน้าตั้งค่าบอกว่า "บัญชี Telegram ที่รับแจ้งเตือนบล็อกบอทนี้อยู่" (เช่น เผลอกดหยุดหรือบล็อกบอทตอนลบแชท):
       กด "เปิดแชทกับบอท" แล้วกด Restart หรือ Unblock ใน Telegram โปรแกรมจะเห็นเองแล้วกลับมาส่งต่อ ไม่ต้องใส่ KEY ใหม่
   • เปิด/ปิดทีละเรื่อง ตั้งจำนวนนาที และปุ่ม "ลองแจ้งเตือน" อยู่ที่แท็บ "แจ้งเตือน" ในหน้าตั้งค่า (ปุ่ม "ตั้งค่า" มุมขวาบนของ Dashboard)
@@ -211,17 +216,19 @@ Questions or problems: ask the person who gave you this program, not the game's 
 
 5. Notifications
 ----------------
-  • LumiDash notifies you when: an account is disconnected and not back within a minute, the character dies,
-    Auto Play seems to have stopped (no hits for 5 minutes; for a character whose Auto Play is set to buff only, no skills), someone whispers, someone invites you to a party or asks to join yours, an item runs low
+  • Select the Silver gain to start a new farming round, or play time for one account. One previous summary is kept until you close the account or change characters.
+  • Select the eye icon for active alerts, history and Farm watch. Choose “If not revived” or “Every death”. Keep LumiDash open. The alarm stops when farming resumes. Snooze for 1 minute or hold for 3 seconds to stop this alarm.
+  • Muting silences alarms and notification sounds for all accounts on this device. Messages still go through. Pausing notifications keeps urgent alerts and farm alarms as configured. You can allow alarms during daily quiet hours too.
+  • In Settings › Notifications, choose alerts for each account, including disconnections lasting 3 minutes, death, stalled farming and low items. Choose this device, Telegram or Discord under Channels.
   • While something is still wrong, the icon at the bottom right has a red dot. Click a notification to go to that account's game window
   • Watching potions or items: Dashboard › "Bag" tab › press the item › tick "Tell me below" and enter a count
   • Potions used: the "Bag" tab says how many bottles of each potion go per hour, how many you pick up, and when you'll run out; it shows after 5 minutes of play
   • Notifications to Telegram too, if you like (optional: the Windows ones stay as they are)
       1) In Telegram, talk to @BotFather, type /newbot and name your bot: you get a KEY
-      2) Settings › "Telegram" tab › paste the KEY and press "Connect"
+      2) Settings › Notifications › Channels › Telegram. Paste the KEY and press "Connect".
       3) Press "Open chat with the bot", then START in Telegram (or send it anything): LumiDash connects by itself, and the bot says hello
-    From then on, what is switched on pops up both in Windows and in Telegram · it sends only when there's a notification, so it doesn't slow the game
-    Notifications (character names, whispers) pass through Telegram's servers · don't tell anyone your KEY · press "Disconnect" when you stop using it
+    Choose which alerts go to each chat. Whispers and invitations are private by default.
+    Notifications (character names and any previews you enable) pass through Telegram's servers · don't tell anyone your KEY · press "Disconnect" when you stop using it
     If Settings says "The Telegram account that gets the notifications has blocked this bot" (say, the bot was stopped or blocked while deleting the chat):
       press "Open chat with the bot", then Restart or Unblock in Telegram: LumiDash notices and carries on, with no new KEY
   • Each kind on or off, the minutes, and the "Test notification" button are in the "Notifications" tab of Settings ("Settings", top right of the Dashboard)
@@ -345,17 +352,19 @@ LumiDash 是粉絲自製的程式，用來同時玩多個 Lumivara Online 帳號
 
 5. 通知
 -------
-  • LumiDash 會在這些時候跳出通知：斷線且 1 分鐘內沒有重新連線、角色死亡、
-    Auto Play 好像停了（5 分鐘沒有攻擊；Auto Play 設成只施放增益、不攻擊的角色，則是沒有用技能）、有人私聊你、有人邀請或申請加入隊伍、物品快用完
+  • 點選本輪 Silver 收益即可開始新一輪掛機。點選遊玩時間可單獨重設該帳號。關閉帳號或切換角色前可查看上一輪摘要。
+  • 點眼睛圖示查看待處理事項、紀錄和掛機監看。可選每次死亡或尚未復活才響鈴。請保持 LumiDash 運作，確認恢復掛機後會停止響鈴。可暫停 1 分鐘或按住 3 秒停止本次鬧鈴。
+  • 暫時靜音會關閉本機所有帳號的鬧鈴和通知音，訊息照常傳送。暫停通知時，緊急通知和掛機鬧鈴仍依設定運作。也可以選擇在每天的安靜時段響鈴。
+  • 在設定 › 通知中依帳號設定斷線 3 分鐘、死亡、停止掛機或道具不足等通知，可選擇此裝置、Telegram 或 Discord。
   • 狀況還沒解除時，右下角的圖示會有紅點。點通知就能前往那個帳號的遊戲視窗
   • 監看藥水或物品：Dashboard ›「背包」分頁 › 點物品 › 勾選「低於此數時提醒」並輸入數量
   • 藥水用量：「背包」分頁會顯示每種藥水每小時用幾瓶、撿到多少，以及還能撐多久，玩滿 5 分鐘後開始顯示
   • 也可以把通知傳到 Telegram（不設定也沒關係，Windows 通知照常）
       1) 在 Telegram 找 @BotFather，輸入 /newbot 並替機器人取名，就會拿到 KEY
-      2) 設定 ›「Telegram」分頁 › 貼上 KEY 後按「連線」
+      2) 設定 › 通知 › 管道 › Telegram，貼上 KEY 後按「連線」
       3) 按「開啟與機器人的聊天」，再到 Telegram 按 START（或隨便傳一則訊息），程式會自動連線，機器人也會傳訊息打招呼
-    之後開啟的通知會同時出現在 Windows 和 Telegram · 只在有通知時才傳送，不會讓遊戲變慢
-    通知內容（角色名稱、私聊內容）會經過 Telegram 的伺服器 · 不要把 KEY 告訴任何人 · 不用時按「中斷連線」
+    可設定各聊天頻道要接收的通知。預設隱藏私聊及邀請內容。
+    通知內容（角色名稱及您允許預覽的內容）會經過 Telegram 的伺服器 · 不要把 KEY 告訴任何人 · 不用時按「中斷連線」
     如果設定頁面顯示「接收通知的 Telegram 帳號封鎖了這個機器人」（例如刪除聊天時不小心停止或封鎖了機器人）：
       按「開啟與機器人的聊天」，然後在 Telegram 按 Restart 或 Unblock，程式會自己發現並繼續傳送，不用重新輸入 KEY
   • 各項通知的開關、分鐘數和「測試通知」按鈕，都在設定的「通知」分頁（Dashboard 右上角的「設定」）
@@ -479,17 +488,19 @@ Ada masalah atau pertanyaan: tanya orang yang memberimu program ini, bukan staf 
 
 5. Notifikasi
 -------------
-  • LumiDash memberi tahu saat: akun terputus dan tidak kembali dalam semenit, karakter mati,
-    Auto Play sepertinya berhenti (tidak memukul selama 5 menit; untuk karakter yang Auto Play-nya diatur hanya buff, tidak pakai skill), ada yang berbisik, ada yang mengundangmu ke party atau minta gabung party-mu, item hampir habis
+  • Pilih Silver ronde ini untuk memulai ronde farming baru, atau pilih durasi bermain untuk satu akun. Ringkasan ronde sebelumnya tersedia hingga akun ditutup atau karakter diganti.
+  • Ketuk ikon mata untuk melihat masalah, riwayat dan pemantauan farming. Pilih setiap kematian atau hanya jika belum bangkit. Biarkan LumiDash berjalan. Alarm berhenti saat farming berlanjut. Tunda 1 menit atau tahan 3 detik untuk menghentikan alarm ini.
+  • Mode senyap mematikan suara alarm dan notifikasi semua akun di perangkat ini. Pesan tetap dikirim. Saat notifikasi dijeda, notifikasi penting dan alarm farming tetap mengikuti pengaturanmu. Alarm juga bisa diaktifkan selama jam tenang harian.
+  • Di Pengaturan › Notifikasi, pilih peringatan tiap akun seperti koneksi terputus 3 menit, mati, berhenti farming dan item menipis. Pilih perangkat ini, Telegram atau Discord.
   • Selama masih ada masalah, ikon di pojok kanan bawah diberi titik merah. Klik notifikasi untuk ke jendela game akun itu
   • Mengawasi potion atau item: Dashboard › tab "Tas" › tekan item › centang "Ingatkan di bawah" lalu isi jumlahnya
   • Potion terpakai: tab "Tas" menunjukkan berapa botol tiap potion terpakai per jam, berapa yang diambil, dan kapan habis; muncul setelah 5 menit main
   • Notifikasi juga ke Telegram, kalau mau (opsional: notifikasi Windows tetap seperti biasa)
       1) Di Telegram, chat dengan @BotFather, ketik /newbot dan beri nama bot-mu: kamu dapat KEY
-      2) Pengaturan › tab "Telegram" › tempel KEY lalu tekan "Hubungkan"
+      2) Pengaturan › Notifikasi › Saluran › Telegram. Tempel KEY lalu tekan "Hubungkan".
       3) Tekan "Buka chat dengan bot", lalu START di Telegram (atau kirim apa saja): LumiDash tersambung sendiri, dan bot menyapa
-    Sejak itu, yang aktif muncul di Windows dan di Telegram · hanya mengirim saat ada notifikasi, jadi tidak memperlambat game
-    Notifikasi (nama karakter, bisikan) lewat server Telegram · jangan beri tahu siapa pun KEY-mu · tekan "Putuskan" saat berhenti memakainya
+    Pilih peringatan untuk setiap obrolan. Isi bisikan dan undangan disembunyikan secara default.
+    Notifikasi (nama karakter dan pratinjau yang kamu aktifkan) lewat server Telegram · jangan beri tahu siapa pun KEY-mu · tekan "Putuskan" saat berhenti memakainya
     Kalau Pengaturan menulis "Akun Telegram penerima notifikasi memblokir bot ini" (misalnya bot dihentikan atau diblokir saat menghapus chat):
       tekan "Buka chat dengan bot", lalu Restart atau Unblock di Telegram: LumiDash tahu dan lanjut, tanpa KEY baru
   • Tiap jenis aktif atau nonaktif, menitnya, dan tombol "Tes notifikasi" ada di tab "Notifikasi" Pengaturan ("Pengaturan", kanan atas Dashboard)
