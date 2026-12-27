@@ -9,7 +9,7 @@
 
 LumiDash เป็นโปรแกรมแฟนเมดสำหรับเล่น Lumivara Online หลายบัญชี ไม่เป็นทางการ ไม่เกี่ยวข้องกับผู้พัฒนาเกม
 
-  • เปิดเกมได้หลายบัญชีพร้อมกัน แต่ละบัญชีมีหน้าต่างและ login ของตัวเอง (เปิดได้ถึง 10 บัญชี · เกิน 3 บัญชี ตัวที่ไม่มี Premium จะไม่ได้ EXP และของดรอป ตามกติกาของเกม ดูข้อ 3)
+  • เปิดเกมได้หลายบัญชีพร้อมกัน แต่ละบัญชีมีหน้าต่างและล็อกอินของตัวเอง ถ้าเกิน 3 ตัว ทุกตัวต้องมี Premium (ดูข้อ 3)
   • มี Dashboard รวมทุกบัญชีไว้ที่เดียว: HP/SP/EXP, EXP ต่อชั่วโมง, เวลาถึงเลเวลถัดไป, แผนที่, มอนรอบตัว, ปาร์ตี้, แชท, กระเป๋า
   • เด้งแจ้งเตือนเมื่อบัญชีไหนต้องการคนดู เช่น หลุด ตาย หรือ Auto Play หยุด
   • อ่านข้อมูลอย่างเดียว ไม่ได้กดหรือเล่นอะไรแทน (Auto Play เป็นระบบของเกมเอง)
@@ -51,13 +51,13 @@ LumiDash เป็นโปรแกรมแฟนเมดสำหรับ�
 
 3. หลายบัญชี
 ------------
-  • กด "เพิ่ม" ใน Dashboard เพื่อเพิ่มบัญชี (ตั้งไว้ได้สูงสุด 10) แล้ว login ไอดีนั้นในหน้าต่างใหม่
+  • กด "เพิ่ม" ใน Dashboard แล้วล็อกอินในหน้าต่างใหม่ LumiDash ไม่จำกัดจำนวนบัญชีที่เพิ่มได้
   • อย่า login ไอดีเดียวกันในสองบัญชี
-  • กติกาของเกม: 1 IP เล่นฟรีพร้อมกันได้ 3 ตัว เกิน 3 ตัวเมื่อไร ทุกตัวต้องมี Premium
-    ไม่งั้นตัวที่ไม่มี Premium ไม่ได้ EXP และของดรอป และเทรด/ตลาด/ขายของให้ NPC ไม่ได้ (หรือเข้าเกมไม่ได้เลย)
+  • ผู้เล่นแต่ละคนเล่นฟรีพร้อมกันได้ไม่เกิน 3 ตัว แม้ใช้หลายเครื่องหรือหลาย IP ถ้าทุกตัวมี Premium จะเปิดกี่ตัวก็ได้
+    เกมนับแยกต่อ IP ด้วย เมื่อเกิน 3 ตัวบน IP เดียวกัน ตัวที่ไม่มี Premium จะไม่ได้ EXP หรือของดรอปและเทรดไม่ได้
     มือถือ เครื่องอื่น หรือเกมที่เปิดในเบราว์เซอร์ ที่ใช้เน็ตเดียวกันนับรวมด้วย
-  • LumiDash ไม่ห้ามเปิดเกิน 3 บัญชี (เช่น เปิดตัวบัฟไว้เฉย ๆ): ตอนเปิดบัญชีที่ 4 จะขึ้นกล่องเตือนครั้งเดียว
-    ว่าบัญชีไหนยังไม่มี Premium แล้วเปิดให้เลย · บัญชีที่เข้าเกมโดยไม่มี Premium ตอนเปิดเกิน 3 จะเด้งเตือนและขึ้นป้ายที่การ์ด
+  • เมื่อเปิดเกิน 3 บัญชี LumiDash จะเตือนครั้งเดียวถ้าพบบัญชีที่ไม่มี Premium หรือยังไม่ได้เข้าเกม
+    ถ้ามีตัวละครในเกมเกิน 3 ตัว ตัวที่ไม่มี Premium จะมีป้ายบนการ์ดและมีการแจ้งเตือน
     และเตือนก่อน Premium ของตัวไหนหมด 30 นาที (เตือนครั้งเดียวต่อบัญชี ปิดได้ที่ ตั้งค่า › แจ้งเตือน › "เปิดเกิน 3 บัญชี" ป้ายที่การ์ดยังขึ้น)
     (LumiDash เห็นแค่บัญชีในโปรแกรม มือถือหรือเครื่องอื่นต้องนับเอง)
   • ชื่อหน้าต่างเกมบอกว่าเป็นบัญชีไหน เช่น "บัญชี 2 · ชื่อตัวละคร"
@@ -148,7 +148,7 @@ LumiDash · Player guide
 
 LumiDash is a fan-made program for playing Lumivara Online with several accounts. It is unofficial and not affiliated with the game's developer.
 
-  • Several accounts at once, each with its own window and login (up to 10 accounts · past 3, the ones without Premium get no EXP or drops, by the game's rules: see 3)
+  • Open several accounts at once, each with its own window and login. Above 3 characters, all need Premium (see 3).
   • One Dashboard for every account: HP/SP/EXP, EXP per hour, time to the next level, the map, monsters nearby, party, chat, bag
   • A notification when an account needs you, such as disconnected, dead, or Auto Play stopped
   • It only reads: it never clicks or plays for you (Auto Play is the game's own)
@@ -190,13 +190,13 @@ Questions or problems: ask the person who gave you this program, not the game's 
 
 3. Several accounts
 -------------------
-  • Press "Add" in the Dashboard to add an account (up to 10), then log in to that game account in its new window
+  • Press "Add" in the Dashboard, then sign in to the new window. LumiDash has no limit on the number of accounts you can add.
   • Don't log in to the same game account in two of them
-  • The game's rule: one IP plays 3 characters at once for free. Past 3, every one needs Premium,
-    or those without get no EXP or drops and can't trade, use the market or sell to NPCs (or can't get into the game at all)
+  • Each person can play up to 3 characters free at once across all devices and IPs. With Premium on every character, there is no limit.
+    The game also counts each IP separately. Above 3 on one IP, characters without Premium get no EXP or drops and cannot trade.
     Phones, other PCs, or the game open in a browser on the same internet count too
-  • LumiDash doesn't stop you opening more than 3 (a character that only gives buffs, say): as the 4th opens, a box says once
-    which accounts have no Premium, and it opens anyway · an account in the game without Premium while more than 3 are open gets a notification and a mark on its card,
+  • When opening more than 3 accounts, LumiDash warns once if any lack Premium or have yet to enter the game.
+    If more than 3 characters are online, each one without Premium gets a notification and a mark on its card,
     and you're told 30 minutes before any account's Premium runs out (once per account; switch it off in Settings › Notifications › "More than 3 accounts": the card still shows it)
     (LumiDash sees only its own accounts: count phones and other PCs yourself)
   • A game window's title says which account it is, such as "Account 2 · character name"
@@ -283,7 +283,7 @@ LumiDash · 玩家簡易說明
 
 LumiDash 是粉絲自製的程式，用來同時玩多個 Lumivara Online 帳號。非官方，與遊戲開發商無關。
 
-  • 可以同時開多個帳號，每個帳號有自己的視窗和登入（最多 10 個帳號 · 依遊戲規定，超過 3 個時沒有 Premium 的角色拿不到 EXP 和掉落物，見第 3 點）
+  • 可以同時開多個帳號，每個帳號都有自己的視窗和登入。超過 3 個角色時，所有角色都需要 Premium（見第 3 點）。
   • 一個 Dashboard 看所有帳號：HP/SP/EXP、每小時 EXP、到下一級的時間、地圖、附近的怪物、隊伍、聊天、背包
   • 帳號需要你處理時會跳出通知，例如斷線、死亡或 Auto Play 停了
   • 只讀取資料，不會替你點擊或操作（Auto Play 是遊戲本身的功能）
@@ -326,13 +326,13 @@ LumiDash 是粉絲自製的程式，用來同時玩多個 Lumivara Online 帳號
 
 3. 多個帳號
 -----------
-  • 在 Dashboard 按「新增」加入帳號（最多 10 個），然後在新的視窗登入那個遊戲帳號
+  • 在 Dashboard 按「新增」，再到新視窗登入。LumiDash 不限制可新增的帳號數量。
   • 不要在兩個帳號登入同一個遊戲帳號
-  • 遊戲規定：同一個 IP 可以免費同時玩 3 個角色。超過 3 個時，每個角色都需要 Premium，
-    否則沒有 Premium 的角色拿不到 EXP 和掉落物，也不能交易、使用市場或賣東西給 NPC（甚至無法進入遊戲）
+  • 每人最多可同時免費玩 3 個角色，跨裝置和 IP 合併計算。所有角色都有 Premium 就不限數量。
+    遊戲也會分別計算每個 IP 的角色數。同一個 IP 超過 3 個角色時，沒有 Premium 的角色拿不到 EXP 和掉落物，也不能交易。
     使用同一個網路的手機、其他電腦，或在瀏覽器開的遊戲也會算進去
-  • LumiDash 不會阻止你開超過 3 個帳號（例如只掛著補狀態的角色）：開第 4 個帳號時會跳出一次視窗，
-    說明哪些帳號沒有 Premium，然後照樣開啟 · 開超過 3 個帳號時，沒有 Premium 的帳號進入遊戲會跳出通知並在卡片上標示，
+  • 開啟超過 3 個帳號時，如果有帳號沒有 Premium 或還沒進入遊戲，LumiDash 會提醒一次。
+    超過 3 個角色同時在線時，沒有 Premium 的角色會收到通知，卡片上也會顯示標記。
     任何帳號的 Premium 到期前 30 分鐘也會提醒（每個帳號只提醒一次，可在 設定 › 通知 ›「超過 3 個帳號」關閉，卡片上仍會顯示）
     （LumiDash 只看得到程式裡的帳號，手機或其他電腦要自己算）
   • 遊戲視窗的標題會顯示是哪個帳號，例如「帳號 2 · 角色名稱」
@@ -419,7 +419,7 @@ LumiDash · Panduan pemain
 
 LumiDash adalah program buatan penggemar untuk main Lumivara Online dengan beberapa akun. Tidak resmi, dan tidak terkait dengan pengembang game.
 
-  • Beberapa akun sekaligus, masing-masing dengan jendela dan login sendiri (hingga 10 akun · lewat 3, yang tanpa Premium tidak dapat EXP atau drop, sesuai aturan game: lihat 3)
+  • Buka beberapa akun sekaligus, masing-masing dengan jendela dan login sendiri. Jika lebih dari 3 karakter, semuanya wajib punya Premium (lihat 3).
   • Satu Dashboard untuk semua akun: HP/SP/EXP, EXP per jam, waktu ke level berikutnya, peta, monster di sekitar, party, chat, tas
   • Notifikasi saat akun butuh kamu, misalnya terputus, mati, atau Auto Play berhenti
   • Hanya membaca: tidak pernah mengklik atau bermain untukmu (Auto Play adalah fitur game sendiri)
@@ -462,13 +462,13 @@ Ada masalah atau pertanyaan: tanya orang yang memberimu program ini, bukan staf 
 
 3. Beberapa akun
 ----------------
-  • Tekan "Tambah" di Dashboard untuk menambah akun (hingga 10), lalu login ke akun game itu di jendela barunya
+  • Tekan "Tambah" di Dashboard, lalu login di jendela baru. LumiDash tidak membatasi jumlah akun yang bisa ditambahkan.
   • Jangan login ke akun game yang sama di dua jendela
-  • Aturan game: satu IP bisa main 3 karakter sekaligus secara gratis. Lewat 3, semuanya butuh Premium,
-    atau yang tanpa Premium tidak dapat EXP atau drop dan tidak bisa trade, memakai Pasar, atau menjual ke NPC (atau tidak bisa masuk game sama sekali)
+  • Setiap pemain bisa memainkan hingga 3 karakter sekaligus secara gratis di semua perangkat dan IP. Jika semuanya punya Premium, jumlahnya tidak dibatasi.
+    Game juga menghitung tiap IP secara terpisah. Jika ada lebih dari 3 karakter pada satu IP, karakter tanpa Premium tidak mendapat EXP atau drop dan tidak bisa trade.
     Ponsel, PC lain, atau game yang terbuka di browser di internet yang sama ikut dihitung
-  • LumiDash tidak melarangmu membuka lebih dari 3 (misalnya karakter yang hanya memberi buff): saat akun ke-4 terbuka, sebuah kotak memberi tahu sekali
-    akun mana yang tanpa Premium, dan akun tetap dibuka · akun di game tanpa Premium saat lebih dari 3 terbuka mendapat notifikasi dan tanda di kartunya,
+  • Saat kamu membuka lebih dari 3 akun, LumiDash memberi peringatan sekali jika ada akun tanpa Premium atau belum masuk game.
+    Jika lebih dari 3 karakter online, tiap karakter tanpa Premium mendapat notifikasi dan tanda di kartunya,
     dan kamu diberi tahu 30 menit sebelum Premium akun mana pun habis (sekali per akun; nonaktifkan di Pengaturan › Notifikasi › "Lebih dari 3 akun": kartu tetap menampilkannya)
     (LumiDash hanya melihat akunnya sendiri: hitung sendiri ponsel dan PC lain)
   • Judul jendela game menyebut akunnya, misalnya "Akun 2 · nama karakter"
